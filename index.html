@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Art L photfolio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <script src="index.js"></script>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo Carousel</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      background-color: #808080
+    }
+
+    body {
+        background-color: #808080;
+    }
+
+    .signature {
+        font-family: 'Palatino';
+        font-size: 36pt;
+        font-weight: normal;
+        color: white;
+        text-align: center;
+    }
+
+    
+/* Main photo carousel */
+.photo-carousel {
+    width: 24%;
+    margin: 40px auto;
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    background-color: #808080;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Sliding photo track */
+.carousel-track {
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+/* Individual photo */
+.carousel-slide {
+    flex: 0 0 100%;
+    min-width: 0;
+    aspect-ratio: 4 / 5;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Photo appearance */
+.carousel-slide img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Thin border INSIDE each photo */
+.carousel-slide::after {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Navigation buttons */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: rgba(0, 0, 0, 0.55);
+    color: white;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 2;
+}
+
+.carousel-prev {
+    left: 12px;
+}
+
+.carousel-next {
+    right: 12px;
+}
+
+.carousel-btn:hover {
+    background: rgba(0, 0, 0, 0.85);
+}
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .photo-carousel {
+        width: 45%;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .photo-carousel {
+        width: 85%;
+    }
+}
+    .paragraph {
+        font-family: Arial, sans-serif;
+        font-size: 18px;
+        color: white;
+        line-height: 1.8;
+        text-align: center;
+        max-width: 700px;
+        margin: 20px auto;
+    }
+
+
+  </style>
+</head>
+
+<body>
+
+  <div class="photo-carousel" aria-label="Photo gallery">
+    <div class="carousel-track">
+
+        <div class="carousel-slide">
+        <img src="IMG_0207.jpeg" alt="Photo 3">
+      
+    </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_5974.jpg" alt="Photo 4">
+      
+    </div>
+      <div class="carousel-slide">
+        <img src="IMG_6150.jpg" alt="Photo 3">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7330.jpg" alt="Photo 4">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7379.jpg" alt="Photo 5">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7380.jpg" alt="Photo 6">
+      
+    </div>
+   <div class="carousel-slide">
+        <img src="IMG_7381.jpg" alt="Photo 7">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7384.jpg" alt="Photo 8">
+      </div>
+
+      <div class="carousel-slide">
+        
+        <img src="IMG_7385.jpg" alt="Photo 9">
+      
+    </div>
+
+      <div class="carousel-slide">
+        
+        <img src="IMG_7386.jpg" alt="Photo 10">
+
+      </div> 
+      
+      <div class="carousel-slide">
+
+        <img src="IMG_7387.jpg" alt="Photo 11">
+
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7388.jpg" alt="Photo 12">
+
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7389.jpg" alt="Photo 13">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7390.jpg" alt="Photo 14">
+
+      </div> 
+      
+      <div class="carousel-slide">
+        <img src="IMG_7391.jpg" alt="Photo 15">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7392.jpg" alt="Photo 16">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7393.jpg" alt="Photo 17">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7394.jpg" alt="Photo 18">
+
+      </div> 
+      
+      <div class="carousel-slide">
+        <img src="IMG_7395.jpg" alt="Photo 19">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7397.jpg" alt="Photo 20">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7398.jpg" alt="Photo 21">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7399.jpg" alt="Photo 22">
+      </div> 
+      
+      <div class="carousel-slide">
+        <img src="IMG_7400.jpg" alt="Photo 23">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7418.jpg" alt="Photo 24">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7420.jpg" alt="Photo 25">
+      </div>
+
+      <div class="carousel-slide">
+        <img src="IMG_7421.jpg" alt="Photo 26">
+      </div>
+
+    </div>
+
+    <button class="carousel-btn carousel-prev"
+            aria-label="Previous photo">
+      &#10094;
+    </button>
+
+    <button class="carousel-btn carousel-next"
+            aria-label="Next photo">
+      &#10095;
+    </button>
+  </div>
+
+  <script>
+    const carousel = document.querySelector(".photo-carousel");
+    const track = carousel.querySelector(".carousel-track");
+    const slides = carousel.querySelectorAll(".carousel-slide");
+    const prevBtn = carousel.querySelector(".carousel-prev");
+    const nextBtn = carousel.querySelector(".carousel-next");
+
+    let currentIndex = 0;
+    let autoPlay;
+
+    function showSlide(index) {
+      currentIndex = (index + slides.length) % slides.length;
+
+      track.style.transform =
+        `translateX(-${currentIndex * 100}%)`;
+    }
+
+    function nextSlide() {
+      showSlide(currentIndex + 1);
+    }
+
+    function prevSlide() {
+      showSlide(currentIndex - 1);
+    }
+
+    function startAutoPlay() {
+      clearInterval(autoPlay);
+      autoPlay = setInterval(nextSlide, 4000);
+    }
+
+    nextBtn.addEventListener("click", () => {
+      nextSlide();
+      startAutoPlay();
+    });
+
+    prevBtn.addEventListener("click", () => {
+      prevSlide();
+      startAutoPlay();
+    });
+
+    carousel.addEventListener("mouseenter", () => {
+      clearInterval(autoPlay);
+    });
+
+    carousel.addEventListener("mouseleave", startAutoPlay);
+
+    document.addEventListener("visibilitychange", () => {
+      if (document.hidden) {
+        clearInterval(autoPlay);
+      } else {
+        startAutoPlay();
+      }
+    });
+
+    showSlide(0);
+    startAutoPlay();
+  </script>
+  <h1 class="signature">ART's &nbsp PHOTOFOLIO of timestopping</h1>
+  <p class="paragraph">
+    Going forward by looking back
+</p>
+</body>
+</html>
+
+  </body>
+</html>
